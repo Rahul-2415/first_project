@@ -1,0 +1,35 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 20px;
+}
+
+.blog-box {
+    border: 1px solid #000;
+    padding: 20px;
+}
+
+.blog-box h2 {
+    margin-top: 0;
+}
+
+.read-more {
+    font-size: 14px;
+}
+
+.section-title {
+    margin-top: 30px;
+}
+
+.image-box img {
+    width: 350px;
+    display: block;
+    margin-bottom: 4px;
+}
+
+.more-images {
+    font-size: 14px;
+}
+
+ol {
+    margin-top: 5px;
+}
